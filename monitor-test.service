@@ -1,0 +1,10 @@
+[Unit]
+Description=Monitor test process and report to monitoring API
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /usr/local/bin/monitor-test.sh
+User=username 
+StandardOutput=journal
+StandardError=journal
